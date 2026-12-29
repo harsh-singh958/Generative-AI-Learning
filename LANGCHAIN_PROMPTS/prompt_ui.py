@@ -57,8 +57,9 @@ information available" instead of guessing.
 
 Ensure the summary is clear, accurate, and aligned with the provided style and length.
 """,
-input_variables=["paper_input", "style_input", "length_input"]
+input_variables=["paper_input", "style_input", "length_input"],validate_template=True
 ) 
+#why am I using validate_template=True? Because it ensures that the template is correctly formatted and all required input variables are provided. If there are any issues with the template, it will raise an error during initialization, allowing me to catch and fix them early in the development process.
 #I will fill the placeholder values in the prompt template using the input variables provided by the user. The model will then generate a summary based on the filled prompt template.
 prompt = template.invoke({'paper_input': paper_input,
                            'style_input': style_input, 
@@ -75,5 +76,5 @@ if st.button('Summarize'):
     #})
     #st.write(result.content)
     result = model.invoke(prompt)
-    print(result.content)
+    st.write(result.content)
     #I am taking three things from the user-->create a prompt template-->fill the prompt template-->invoke the model using the filled prompt template ---> send to the llm as input--->and finally display the output .

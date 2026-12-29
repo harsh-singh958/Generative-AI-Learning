@@ -1,0 +1,28 @@
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables and API keys
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model downloads and cache
+.cache/
+models/
+*.safetensors
+*.bin
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

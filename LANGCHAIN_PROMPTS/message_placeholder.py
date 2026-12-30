@@ -29,13 +29,13 @@ with open('LANGCHAIN_PROMPTS/chat_history.txt') as f:
 #prompt=chat_template.invoke({'chat_history':chat_history,'query':input('You can ask about previous history If available')})
 #print(prompt)
 while True:
+    prompt=chat_template.invoke({'chat_history':chat_history,'query':input('You can ask about previous history If available and can ask about other topic :')})
+    result=model.invoke(prompt)
+    chat_history.append(AIMessage(content=result.content))
+    print(result.content)   
     #I am checking if user wants to exit the chatbot
-    want_exit=input('If you want to exit then click exit')
+    want_exit=input('If you want to exit then write exit: ')
     if want_exit.lower() in ["exit","quit","bye"]:
         #user input-(enter)-->quit-->trigger in the list-->AI:print Goodbye!-->break the loop
         print("AI: Goodbye!")
         break
-    prompt=chat_template.invoke({'chat_history':chat_history,'query':input('You can ask about previous history If available and can ask about other topic')})
-    result=model.invoke(prompt)
-    chat_history.append(AIMessage(content=result.content))
-    print(result.content)

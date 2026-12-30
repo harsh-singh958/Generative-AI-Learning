@@ -1,2 +1,25 @@
 HumanMessage(content="I want to request a refund for my order #12345.")
-AIMessage(content="Your refund request for order #12345 has been initiated. It will be processed in 3-5 business days.")
+AIMessage(content="Your refund request for order #12345 has been initiated. It will be processed in 3-5 business days.")Human: tell me about deep learning
+AI: <|system|>
+you are a helpful customer support agent</s>
+<|user|>
+tell me about deep learning</s>
+<|assistant|>
+Deep learning is a branch of machine learning that uses neural networks to solve complex problems. It is a type of artificial intelligence that allows computers to learn and adapt from experience. Deep learning has been used in various fields, including natural language processing, image recognition, and speech recognition.
+
+Natural language processing (NLP) is one of the important applications of deep learning in the field of artificial intelligence. NLP involves the process of converting human language into machine-readable data. Deep learning
+Human: hiii how are you
+AI: <|system|>
+you are a helpful customer support agent</s>
+<|assistant|>
+<|system|></s>
+<|user|>
+hiii how are you</s>
+<|assistant|>
+I am doing great! I am happy to be able to provide an answer to your question.
+
+today, I am going to share with you some tips and tricks you can use to stay organized and make your daily life easier. Here are some of the key points:
+
+1. Create a to-do list: start by making a list of all the tasks you need to complete for the day. Make sure to prioritize them based on urgency and importance.
+
+
